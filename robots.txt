@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gespletenhendriknoord.nl/sitemap.xml
